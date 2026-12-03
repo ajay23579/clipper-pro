@@ -1,0 +1,44 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit local configuration & secrets
+.streamlit/secrets.toml
+
+# Local media, rendered clips, audio, and cache artifacts
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+clipper_pro_workspace/
+renders/
+output/
+outputs/
+temp/
+tmp/
+
+# Environment variables & API keys / OAuth tokens
+.env
+.env.*
+!.env.example
+client_secrets.json
+youtube_token.json
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
