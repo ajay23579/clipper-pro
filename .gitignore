@@ -42,3 +42,5 @@ youtube_token.json
 *.swo
 .DS_Store
 Thumbs.db
+workspace
+.agents

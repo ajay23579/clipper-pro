@@ -1,6 +1,8 @@
 streamlit
-google-genai
-opencv-python
+streamlit-cropper
+pillow
+opencv-python-headless
 numpy
 imageio-ffmpeg
+google-genai
 yt-dlp
